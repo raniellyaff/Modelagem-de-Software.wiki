@@ -1,22 +1,22 @@
 # Diagrama Casos de Uso
 
-<img width="1054" height="707" alt="image" src="https://github.com/user-attachments/assets/b41f297c-7e9c-4b29-88a4-5d7dacbf44eb" />
+![diagrama casos de uso](https://github.com/user-attachments/assets/79f92925-83a0-4727-832c-49e2815cd405)
 
 # Descrição Casos de Uso
 
 Identificação | CU-01
 -- | --
-Função | Permite que o cliente compre ingresso selecionando sessão e assentos.
+Função | Comprar Ingresso
 Atores | Cliente (Inteira, Meia, Fidelidade, Fidelidade Meia), Instituição de Pagamento
 Pré-condição | Filmes e sessões estão cadastrados e disponíveis no sistema.
 Pós-condição | Ingresso emitido e assento marcado como indisponível.
-Fluxo principal | 1. O cliente consulta filmes em cartaz. 2. O cliente seleciona cinema, sala e sessão. 3. O cliente escolhe os assentos. 4. O sistema controla a disponibilidade dos assentos. 5. O cliente escolhe a forma de pagamento. 6. O sistema envia a solicitação para a Instituição de Pagamento. 7. O pagamento é autorizado. 8. O sistema gera o ingresso. 9. O sistema registra a venda.
+Fluxo principal | 1. O cliente consulta filmes em cartaz. 2. O cliente seleciona cinema, sala e sessão. 3. O cliente escolhe os assentos. 4. O sistema controla a disponibilidade dos assentos. 5. O cliente seleciona o tipo de ingresso. 6. O cliente escolhe a forma de pagamento. 7. O sistema envia a solicitação para a Instituição de Pagamento. 8. O pagamento é autorizado. 8. O sistema gera o ingresso. 9. O sistema registra a venda.
 Fluxo Alternativo | 4a. Assento indisponível: O sistema informa que o assento já foi reservado e solicita nova escolha.
 Fluxo Exceção | 6a. Pagamento recusado: O sistema informa erro e permite nova tentativa.
 
 Identificação | CU-02
 -- | --
-Função | Controla a disponibilidade de assentos em tempo real.
+Função | Controlar disponibilidade de assentos
 Atores | Sistema
 Pré-condição | Cliente selecionou assentos para reserva.
 Pós-condição | Assentos confirmados ou bloqueados temporariamente.
@@ -26,7 +26,7 @@ Fluxo Exceção | 2a. Falha no controle em tempo real: O sistema cancela a opera
 
 Identificação | CU-03
 -- | --
-Função | Permite aplicar desconto de meia-entrada conforme legislação.
+Função | Verificar meia entrada
 Atores | Cliente Meia, Cliente Fidelidade Meia
 Pré-condição | Cliente informa que possui direito à meia-entrada.
 Pós-condição | Desconto aplicado e categoria registrada para relatórios obrigatórios à Agência Nacional do Cinema.
@@ -36,17 +36,17 @@ Fluxo Exceção | 3b. Erro na validação: O sistema impede a finalização da c
 
 Identificação | CU-04
 -- | --
-Função | Aplica benefícios do programa de fidelidade.
+Função | Aplicar benefícios fidelidade
 Atores | Cliente Fidelidade, Cliente Fidelidade Meia
 Pré-condição | Cliente cadastrado no programa de fidelidade.
 Pós-condição | Benefícios aplicados (melhores assentos ou ingresso gratuito).
-Fluxo principal | 1. O sistema verifica participação no programa. 2. O sistema verifica se a compra ocorre com dois dias de antecedência. 3. O sistema libera melhores assentos. 4. O sistema verifica se o cliente está no mês de aniversário. 5. O sistema concede ingresso gratuito.
+Fluxo principal | 1. O sistema verifica participação no programa. 2. O sistema verifica se a compra ocorre com dois dias de antecedência. 3. O sistema libera melhores assentos. 4. O sistema libera assentos preferenciais. 5. O sistema verifica se o cliente está no mês de aniversário. 6. O sistema concede ingresso gratuito.
 Fluxo Alternativo | 2a. Compra fora do prazo: O benefício de melhores assentos não é aplicado.
 Fluxo Exceção | 4a. Benefício já utilizado no mês: O sistema não concede novo ingresso gratuito.
 
 Identificação | CU-05
 -- | --
-Função | Permite ao administrador cadastrar filme, sala ou sessão.
+Função | Cadastrar filme, sala ou sessão
 Atores | Administrador
 Pré-condição | Administrador autenticado no sistema e lista oficial recebida da Agência Nacional do Cinema.
 Pós-condição | Filme, sala ou sessão cadastrados com sucesso.
@@ -56,7 +56,7 @@ Fluxo Exceção | 6a. Falha no salvamento: O sistema informa erro.
 
 Identificação | CU-06
 -- | --
-Função | Permite ao administrador gerenciar filme, sala ou sessão.
+Função | Gerenciar filme, sala ou sessão
 Atores | Administrador
 Pré-condição | Item previamente cadastrado no sistema.
 Pós-condição | Dados atualizados ou removidos.
@@ -66,7 +66,7 @@ Fluxo Exceção | 4a. Falha na atualização: O sistema informa erro.
 
 Identificação | CU-07
 -- | --
-Função | Permite gerar relatório de vendas e renda por sessão.
+Função | Gerar relatório de vendas por sessão
 Atores | Administrador
 Pré-condição | Sessão finalizada.
 Pós-condição | Relatório disponível para consulta e exportação.
@@ -76,7 +76,7 @@ Fluxo Exceção | 3a. Erro na geração do relatório: O sistema informa falha.
 
 Identificação | CU-08
 -- | --
-Função | Permite enviar relatórios obrigatórios para a Agência Nacional do Cinema.
+Função | Enviar relatórios para Ancine
 Atores | Administrador, Agente ANCINE
 Pré-condição | Relatórios gerados e validados.
 Pós-condição | Relatórios enviados com confirmação de recebimento.
@@ -86,7 +86,7 @@ Fluxo Exceção | 3a. Falha de conexão com a ANCINE: O sistema registra erro.
 
 Identificação | CU-09
 -- | --
-Função | Permite que a ANCINE envie a lista oficial de filmes disponíveis.
+Função | Enviar Lista de Filmes Disponíveis
 Atores | Agente ANCINE
 Pré-condição | Lista oficial atualizada.
 Pós-condição | Lista armazenada no sistema.
@@ -96,7 +96,7 @@ Fluxo Exceção | 2b. Erro no envio: O sistema rejeita os dados.
 
 Identificação | CU-10
 -- | --
-Função | Permite que a ANCINE receba a lista de filmes escolhidos para exibição.
+Função | Receber Lista de Filmes Escolhidos
 Atores | Agente ANCINE
 Pré-condição | Administrador selecionou filmes da lista oficial.
 Pós-condição | ANCINE registra os títulos exibidos.
@@ -106,7 +106,7 @@ Fluxo Exceção | 2a. Falha de transmissão: O sistema registra erro.
 
 Identificação | CU-11
 -- | --
-Função | Permite que a Instituição de Pagamento gerencie o processamento do pagamento.
+Função | Gerenciar pagamento
 Atores | Instituição de Pagamento
 Pré-condição | Cliente confirmou a compra do ingresso.
 Pós-condição | Pagamento autorizado ou recusado com retorno ao sistema.
