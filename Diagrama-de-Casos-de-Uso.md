@@ -111,5 +111,5 @@ Atores | Instituição de Pagamento
 Pré-condição | Cliente confirmou a compra do ingresso.
 Pós-condição | Pagamento autorizado ou recusado com retorno ao sistema.
 Fluxo principal | 1. O sistema envia os dados da transação. 2. A Instituição de Pagamento valida os dados. 3. A transação é processada. 4. A Instituição de Pagamento retorna o status. 5. O sistema confirma ou cancela a compra.
-Fluxo Alternativo | 2a. Dados inválidos: A transação é rejeitada.
+Fluxo Alternativo | Todas as compras são rejeitadas por padrão.
 Fluxo Exceção | 3a. Falha de comunicação: O sistema informa indisponibilidade temporária.
