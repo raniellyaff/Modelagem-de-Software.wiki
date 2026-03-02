@@ -4,7 +4,7 @@
 
 # Descrição Casos de Uso
 
-Identificação | CU-01
+Identificação | UC-01
 -- | --
 Função | Comprar Ingresso
 Atores | Cliente (Inteira, Meia, Fidelidade, Fidelidade Meia), Instituição de Pagamento
@@ -14,7 +14,7 @@ Fluxo principal | 1. O cliente consulta filmes em cartaz. 2. O cliente seleciona
 Fluxo Alternativo | 4a. Assento indisponível: O sistema informa que o assento já foi reservado e solicita nova escolha.
 Fluxo Exceção | 6a. Pagamento recusado: O sistema informa erro e permite nova tentativa.
 
-Identificação | CU-02
+Identificação | UC-02
 -- | --
 Função | Controlar disponibilidade de assentos
 Atores | Sistema
@@ -24,7 +24,7 @@ Fluxo principal | 1. O sistema verifica a disponibilidade dos assentos. 2. O sis
 Fluxo Alternativo | 1a. Assento já reservado: O sistema informa indisponibilidade.
 Fluxo Exceção | 2a. Falha no controle em tempo real: O sistema cancela a operação.
 
-Identificação | CU-03
+Identificação | UC-03
 -- | --
 Função | Verificar meia entrada
 Atores | Cliente Meia, Cliente Fidelidade Meia
@@ -34,7 +34,7 @@ Fluxo principal | 1. O cliente informa a categoria (estudante, maior de 65 anos 
 Fluxo Alternativo | 3a. Comprovação inválida: O sistema não aplica o desconto.
 Fluxo Exceção | 3b. Erro na validação: O sistema impede a finalização da compra.
 
-Identificação | CU-04
+Identificação | UC-04
 -- | --
 Função | Aplicar benefícios fidelidade
 Atores | Cliente Fidelidade, Cliente Fidelidade Meia
@@ -44,7 +44,7 @@ Fluxo principal | 1. O sistema verifica participação no programa. 2. O sistema
 Fluxo Alternativo | 2a. Compra fora do prazo: O benefício de melhores assentos não é aplicado.
 Fluxo Exceção | 4a. Benefício já utilizado no mês: O sistema não concede novo ingresso gratuito.
 
-Identificação | CU-05
+Identificação | UC-05
 -- | --
 Função | Cadastrar filme, sala ou sessão
 Atores | Administrador
@@ -54,7 +54,7 @@ Fluxo principal | 1. O administrador acessa o módulo de cadastro. 2. O sistema 
 Fluxo Alternativo | 5a. Dados inválidos: O sistema solicita correção.
 Fluxo Exceção | 6a. Falha no salvamento: O sistema informa erro.
 
-Identificação | CU-06
+Identificação | UC-06
 -- | --
 Função | Gerenciar filme, sala ou sessão
 Atores | Administrador
@@ -64,7 +64,7 @@ Fluxo principal | 1. O administrador seleciona o item desejado. 2. O administrad
 Fluxo Alternativo | 2a. Sessão com ingressos vendidos: O sistema impede exclusão.
 Fluxo Exceção | 4a. Falha na atualização: O sistema informa erro.
 
-Identificação | CU-07
+Identificação | UC-07
 -- | --
 Função | Gerar relatório de vendas por sessão
 Atores | Administrador
@@ -74,7 +74,7 @@ Fluxo principal | 1. O administrador acessa a área de relatórios. 2. O adminis
 Fluxo Alternativo | 2a. Sessão sem vendas: O sistema informa ausência de dados.
 Fluxo Exceção | 3a. Erro na geração do relatório: O sistema informa falha.
 
-Identificação | CU-08
+Identificação | UC-08
 -- | --
 Função | Enviar relatórios para Ancine
 Atores | Administrador, Agente ANCINE
@@ -84,7 +84,7 @@ Fluxo principal | 1. O administrador solicita o envio. 2. O sistema consolida os
 Fluxo Alternativo | 4a. Confirmação não recebida: O sistema permite reenvio.
 Fluxo Exceção | 3a. Falha de conexão com a ANCINE: O sistema registra erro.
 
-Identificação | CU-09
+Identificação | UC-09
 -- | --
 Função | Enviar Lista de Filmes Disponíveis
 Atores | Agente ANCINE
@@ -94,7 +94,7 @@ Fluxo principal | 1. A ANCINE envia a lista oficial. 2. O sistema recebe os dado
 Fluxo Alternativo | 2a. Lista já atualizada: O sistema apenas confirma.
 Fluxo Exceção | 2b. Erro no envio: O sistema rejeita os dados.
 
-Identificação | CU-10
+Identificação | UC-10
 -- | --
 Função | Receber Lista de Filmes Escolhidos
 Atores | Agente ANCINE
@@ -104,7 +104,7 @@ Fluxo principal | 1. O sistema consolida os títulos selecionados. 2. O sistema 
 Fluxo Alternativo | 3a. Confirmação pendente: O sistema mantém status aguardando.
 Fluxo Exceção | 2a. Falha de transmissão: O sistema registra erro.
 
-Identificação | CU-11
+Identificação | UC-11
 -- | --
 Função | Gerenciar pagamento
 Atores | Instituição de Pagamento
