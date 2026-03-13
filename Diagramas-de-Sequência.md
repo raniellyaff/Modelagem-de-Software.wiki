@@ -8,10 +8,13 @@
 <img width="685" height="647" alt="diagramas - modelagem de software-Página-2 drawio (1)" src="https://github.com/user-attachments/assets/01d18bb0-1327-4d55-93f2-a3353a92ab7e" />
 
 # UC-04 – Aplicar Benefícios Fidelidade
+<img width="686" height="921" alt="diagramas - modelagem de software-Página-4 drawio (2)" src="https://github.com/user-attachments/assets/3dbaaf05-54ee-44ac-8246-cfab9e26506b" />
 
 # UC-05 – Cadastrar Filme, Sala ou Sessão
+<img width="685" height="783" alt="diagramas - modelagem de software-Página-4 drawio (3)" src="https://github.com/user-attachments/assets/b8cc8e6a-0eba-420b-9b5e-4433a7cc889c" />
 
 # UC-06 – Gerenciar Filme, Sala ou Sessão
+<img width="728" height="801" alt="diagramas - modelagem de software-Página-4 drawio (4)" src="https://github.com/user-attachments/assets/9c615887-320e-4aa8-a5a6-da4c7fc95265" />
 
 # UC-07 – Gerar Relatório de Vendas
 
