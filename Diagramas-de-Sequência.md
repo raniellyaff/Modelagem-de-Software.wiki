@@ -26,5 +26,7 @@
 <img width="501" height="571" alt="diagramas - modelagem de software-Página-4 drawio (7)" src="https://github.com/user-attachments/assets/0c886362-6600-4ff7-9eb8-21b937146f3d" />
 
 # UC-10 – Receber Lista de Filmes
+<img width="375" height="571" alt="diagramas - modelagem de software-Página-4 drawio (8)" src="https://github.com/user-attachments/assets/93f58250-a46e-4da4-a0d9-a23e7779bf16" />
 
 # UC-11 – Gerenciar Pagamento
+<img width="441" height="571" alt="diagramas - modelagem de software-Página-4 drawio (9)" src="https://github.com/user-attachments/assets/d2b0ba52-6b05-48a5-b4a3-0591197eb385" />
