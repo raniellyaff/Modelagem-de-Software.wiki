@@ -17,10 +17,13 @@
 <img width="728" height="801" alt="diagramas - modelagem de software-Página-4 drawio (4)" src="https://github.com/user-attachments/assets/9c615887-320e-4aa8-a5a6-da4c7fc95265" />
 
 # UC-07 – Gerar Relatório de Vendas
+<img width="632" height="711" alt="diagramas - modelagem de software-Página-4 drawio (5)" src="https://github.com/user-attachments/assets/fc9c3956-4e63-4e10-a4e6-a40782246b72" />
 
 # UC-08 – Enviar Relatórios para ANCINE
+<img width="541" height="571" alt="diagramas - modelagem de software-Página-4 drawio (6)" src="https://github.com/user-attachments/assets/80fabeb5-810d-4d59-bab1-63f0a18b3f58" />
 
 # UC-09 – Enviar Lista de Filmes
+<img width="501" height="571" alt="diagramas - modelagem de software-Página-4 drawio (7)" src="https://github.com/user-attachments/assets/0c886362-6600-4ff7-9eb8-21b937146f3d" />
 
 # UC-10 – Receber Lista de Filmes
 
