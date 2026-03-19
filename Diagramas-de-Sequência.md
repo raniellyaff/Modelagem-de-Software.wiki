@@ -14,7 +14,7 @@
 <img width="685" height="783" alt="diagramas - modelagem de software-Página-4 drawio (3)" src="https://github.com/user-attachments/assets/b8cc8e6a-0eba-420b-9b5e-4433a7cc889c" />
 
 # UC-06 – Gerenciar Filme, Sala ou Sessão
-<img width="728" height="801" alt="diagramas - modelagem de software-Página-4 drawio (4)" src="https://github.com/user-attachments/assets/9c615887-320e-4aa8-a5a6-da4c7fc95265" />
+<img width="508" height="680" alt="image" src="https://github.com/user-attachments/assets/53d456f3-10b5-460a-b673-4a1643e8d8d4" />
 
 # UC-07 – Gerar Relatório de Vendas
 <img width="632" height="711" alt="diagramas - modelagem de software-Página-4 drawio (5)" src="https://github.com/user-attachments/assets/fc9c3956-4e63-4e10-a4e6-a40782246b72" />
