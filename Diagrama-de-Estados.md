@@ -8,4 +8,5 @@ Diagrama de Estados
 <img width="1007" height="726" alt="image" src="https://github.com/user-attachments/assets/852c5b5e-b6ce-4b36-8633-8eb556a52c93" />
 <img width="1004" height="196" alt="image" src="https://github.com/user-attachments/assets/d72a84c7-0d38-45d9-ba4e-a540125bd2dd" />
 <img width="811" height="202" alt="image" src="https://github.com/user-attachments/assets/4251398c-61e3-4c06-94c9-843b2160f00e" />
+<img width="967" height="744" alt="image" src="https://github.com/user-attachments/assets/5cfe0abf-312c-43ea-aa52-dff6f1966108" />
 
